@@ -1,0 +1,14 @@
+# Device credentials - never commit
+.tidbyt-device
+
+# Local-only apps (not published)
+dj-events/
+bpm-pulse-clock/
+
+# Render artifacts (regenerated on demand)
+*.webp
+*.gif
+
+# Local tooling state
+.claude/
+.DS_Store
